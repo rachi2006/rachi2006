@@ -16,8 +16,8 @@
 
 <br>
 <p align="center">
-  <img src="./avi-ascii.svg" width="450" alt="ASCII portrait"/>
-  <img src="./rachith-robot-info.svg" width="490" alt="Personal information"/>
+  <img src="./avi-ascii.svg" width="350" alt="ASCII portrait"/>
+  <img src="./rachith-robot-info.svg" width="430" alt="Personal information"/>
 </p>
 
 ---
